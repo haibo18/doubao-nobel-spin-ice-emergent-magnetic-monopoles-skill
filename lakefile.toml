@@ -1,0 +1,5 @@
+name = "doubao-nobel-spin-ice-emergent-magnetic-monopoles-skill"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
